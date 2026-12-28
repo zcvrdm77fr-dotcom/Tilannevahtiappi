@@ -1,0 +1,25 @@
+name: Tilannevahti IPA
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ipa
+  cancel-in-progress: true
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: node Tests/feeds.cjs
+      - run: bash build.sh
+      - name: Julkaise allekirjoitettava IPA
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.0.$GITHUB_RUN_NUMBER" out/Tilannevahti.ipa out/SHA256.txt --target "$GITHUB_SHA" --title "Tilannevahti 1.0 ($GITHUB_RUN_NUMBER)" --notes "iPhone, iOS 17+. Allekirjoita IPA omalla Apple-tilillä ennen asennusta. Ilmoitukset ovat paikallisia ja iOS ajoittaa taustahaun." --latest

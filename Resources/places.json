@@ -1,0 +1,1963 @@
+[
+ {
+  "name": "Helsinki",
+  "lat": 60.1699,
+  "lng": 24.9384,
+  "pop": 658864,
+  "sv": "Helsingfors"
+ },
+ {
+  "name": "Espoo",
+  "lat": 60.2055,
+  "lng": 24.6559,
+  "pop": 323910,
+  "sv": "Esbo"
+ },
+ {
+  "name": "Tampere",
+  "lat": 61.4981,
+  "lng": 23.7608,
+  "pop": 260646,
+  "sv": "Tammerfors"
+ },
+ {
+  "name": "Vantaa",
+  "lat": 60.292,
+  "lng": 25.041,
+  "pop": 252724,
+  "sv": "Vanda"
+ },
+ {
+  "name": "Oulu",
+  "lat": 65.0124,
+  "lng": 25.4682,
+  "pop": 216066,
+  "sv": "Uleåborg"
+ },
+ {
+  "name": "Turku",
+  "lat": 60.4518,
+  "lng": 22.267,
+  "pop": 206655,
+  "sv": "Åbo"
+ },
+ {
+  "name": "Jyväskylä",
+  "lat": 62.2415,
+  "lng": 25.7209,
+  "pop": 148744
+ },
+ {
+  "name": "Kuopio",
+  "lat": 62.8924,
+  "lng": 27.677,
+  "pop": 125462
+ },
+ {
+  "name": "Lahti",
+  "lat": 60.9832,
+  "lng": 25.657,
+  "pop": 121622,
+  "sv": "Lahtis"
+ },
+ {
+  "name": "Pori",
+  "lat": 61.4807,
+  "lng": 21.7852,
+  "pop": 83157,
+  "sv": "Björneborg"
+ },
+ {
+  "name": "Joensuu",
+  "lat": 62.6012,
+  "lng": 29.7632,
+  "pop": 78398
+ },
+ {
+  "name": "Kouvola",
+  "lat": 60.868,
+  "lng": 26.704,
+  "pop": 78094
+ },
+ {
+  "name": "Lappeenranta",
+  "lat": 61.0587,
+  "lng": 28.1887,
+  "pop": 72909,
+  "sv": "Villmanstrand"
+ },
+ {
+  "name": "Vaasa",
+  "lat": 63.096,
+  "lng": 21.6158,
+  "pop": 69819,
+  "sv": "Vasa"
+ },
+ {
+  "name": "Hämeenlinna",
+  "lat": 60.996,
+  "lng": 24.4643,
+  "pop": 68473,
+  "sv": "Tavastehus"
+ },
+ {
+  "name": "Seinäjoki",
+  "lat": 62.7945,
+  "lng": 22.8282,
+  "pop": 66848
+ },
+ {
+  "name": "Rovaniemi",
+  "lat": 66.499,
+  "lng": 25.6887,
+  "pop": 65670
+ },
+ {
+  "name": "Porvoo",
+  "lat": 60.3923,
+  "lng": 25.6651,
+  "pop": 51853,
+  "sv": "Borgå"
+ },
+ {
+  "name": "Mikkeli",
+  "lat": 61.6886,
+  "lng": 27.2723,
+  "pop": 51661,
+  "sv": "S:t Michel"
+ },
+ {
+  "name": "Salo",
+  "lat": 60.3833,
+  "lng": 23.1333,
+  "pop": 50794
+ },
+ {
+  "name": "Kotka",
+  "lat": 60.4664,
+  "lng": 26.9458,
+  "pop": 50157
+ },
+ {
+  "name": "Kokkola",
+  "lat": 63.8385,
+  "lng": 23.1307,
+  "pop": 48361,
+  "sv": "Karleby"
+ },
+ {
+  "name": "Järvenpää",
+  "lat": 60.4737,
+  "lng": 25.0899,
+  "pop": 46942,
+  "sv": "Träskända"
+ },
+ {
+  "name": "Lohja",
+  "lat": 60.2486,
+  "lng": 24.0653,
+  "pop": 45686,
+  "sv": "Lojo"
+ },
+ {
+  "name": "Nurmijärvi",
+  "lat": 60.4641,
+  "lng": 24.8073,
+  "pop": 45356
+ },
+ {
+  "name": "Hyvinkää",
+  "lat": 60.63,
+  "lng": 24.859,
+  "pop": 43515,
+  "sv": "Hyvinge"
+ },
+ {
+  "name": "Tuusula",
+  "lat": 60.4037,
+  "lng": 25.0264,
+  "pop": 42624,
+  "sv": "Tusby"
+ },
+ {
+  "name": "Kirkkonummi",
+  "lat": 60.1238,
+  "lng": 24.4385,
+  "pop": 41821,
+  "sv": "Kyrkslätt"
+ },
+ {
+  "name": "Rauma",
+  "lat": 61.1272,
+  "lng": 21.5113,
+  "pop": 38909,
+  "sv": "Raumo"
+ },
+ {
+  "name": "Kerava",
+  "lat": 60.4034,
+  "lng": 25.105,
+  "pop": 38535,
+  "sv": "Kervo"
+ },
+ {
+  "name": "Kaarina",
+  "lat": 60.406,
+  "lng": 22.37,
+  "pop": 36631,
+  "sv": "S:t Karins"
+ },
+ {
+  "name": "Nokia",
+  "lat": 61.4667,
+  "lng": 23.5,
+  "pop": 36486
+ },
+ {
+  "name": "Kajaani",
+  "lat": 64.2273,
+  "lng": 27.7285,
+  "pop": 36458,
+  "sv": "Kajana"
+ },
+ {
+  "name": "Kangasala",
+  "lat": 61.4638,
+  "lng": 24.076,
+  "pop": 34315
+ },
+ {
+  "name": "Ylöjärvi",
+  "lat": 61.5563,
+  "lng": 23.5961,
+  "pop": 33731
+ },
+ {
+  "name": "Savonlinna",
+  "lat": 61.8699,
+  "lng": 28.88,
+  "pop": 31283,
+  "sv": "Nyslott"
+ },
+ {
+  "name": "Vihti",
+  "lat": 60.417,
+  "lng": 24.3196,
+  "pop": 28864,
+  "sv": "Vichtis"
+ },
+ {
+  "name": "Riihimäki",
+  "lat": 60.7377,
+  "lng": 24.7773,
+  "pop": 28610
+ },
+ {
+  "name": "Raisio",
+  "lat": 60.4859,
+  "lng": 22.1689,
+  "pop": 25846,
+  "sv": "Reso"
+ },
+ {
+  "name": "Lempäälä",
+  "lat": 61.3167,
+  "lng": 23.75,
+  "pop": 25036
+ },
+ {
+  "name": "Imatra",
+  "lat": 61.1718,
+  "lng": 28.7524,
+  "pop": 24581
+ },
+ {
+  "name": "Raahe",
+  "lat": 64.6833,
+  "lng": 24.4833,
+  "pop": 23566,
+  "sv": "Brahestad"
+ },
+ {
+  "name": "Sipoo",
+  "lat": 60.377,
+  "lng": 25.267,
+  "pop": 22903,
+  "sv": "Sibbo"
+ },
+ {
+  "name": "Hollola",
+  "lat": 61.0,
+  "lng": 25.5,
+  "pop": 22843
+ },
+ {
+  "name": "Siilinjärvi",
+  "lat": 63.0833,
+  "lng": 27.6667,
+  "pop": 21383
+ },
+ {
+  "name": "Pirkkala",
+  "lat": 61.4612,
+  "lng": 23.6323,
+  "pop": 21204,
+  "sv": "Birkala"
+ },
+ {
+  "name": "Mäntsälä",
+  "lat": 60.6333,
+  "lng": 25.3167,
+  "pop": 20966
+ },
+ {
+  "name": "Tornio",
+  "lat": 65.8481,
+  "lng": 24.1466,
+  "pop": 20932,
+  "sv": "Torneå"
+ },
+ {
+  "name": "Valkeakoski",
+  "lat": 61.2642,
+  "lng": 24.0312,
+  "pop": 20859
+ },
+ {
+  "name": "Lieto",
+  "lat": 60.5103,
+  "lng": 22.4618,
+  "pop": 20694,
+  "sv": "Lundo"
+ },
+ {
+  "name": "Iisalmi",
+  "lat": 63.5592,
+  "lng": 27.1907,
+  "pop": 20330,
+  "sv": "Idensalmi"
+ },
+ {
+  "name": "Naantali",
+  "lat": 60.4674,
+  "lng": 22.0243,
+  "pop": 20312,
+  "sv": "Nådendal"
+ },
+ {
+  "name": "Pietarsaari",
+  "lat": 63.6749,
+  "lng": 22.7026,
+  "pop": 19668,
+  "sv": "Jakobstad"
+ },
+ {
+  "name": "Varkaus",
+  "lat": 62.3153,
+  "lng": 27.873,
+  "pop": 19603
+ },
+ {
+  "name": "Kurikka",
+  "lat": 62.6167,
+  "lng": 22.4167,
+  "pop": 19474
+ },
+ {
+  "name": "Kemi",
+  "lat": 65.7364,
+  "lng": 24.5637,
+  "pop": 19332
+ },
+ {
+  "name": "Hamina",
+  "lat": 60.5697,
+  "lng": 27.1979,
+  "pop": 19305,
+  "sv": "Fredrikshamn"
+ },
+ {
+  "name": "Jämsä",
+  "lat": 61.8642,
+  "lng": 25.19,
+  "pop": 19209
+ },
+ {
+  "name": "Laukaa",
+  "lat": 62.4141,
+  "lng": 25.9519,
+  "pop": 18876,
+  "sv": "Laukas"
+ },
+ {
+  "name": "Heinola",
+  "lat": 61.2056,
+  "lng": 26.0381,
+  "pop": 17746
+ },
+ {
+  "name": "Äänekoski",
+  "lat": 62.6,
+  "lng": 25.7333,
+  "pop": 17614
+ },
+ {
+  "name": "Pieksämäki",
+  "lat": 62.3,
+  "lng": 27.1333,
+  "pop": 17243
+ },
+ {
+  "name": "Sastamala",
+  "lat": 61.341,
+  "lng": 22.909,
+  "pop": 16635
+ },
+ {
+  "name": "Forssa",
+  "lat": 60.8146,
+  "lng": 23.6215,
+  "pop": 16368
+ },
+ {
+  "name": "Orimattila",
+  "lat": 60.8049,
+  "lng": 25.7296,
+  "pop": 15628
+ },
+ {
+  "name": "Ylivieska",
+  "lat": 64.0833,
+  "lng": 24.55,
+  "pop": 15375
+ },
+ {
+  "name": "Loimaa",
+  "lat": 60.8497,
+  "lng": 23.0561,
+  "pop": 15248
+ },
+ {
+  "name": "Kontiolahti",
+  "lat": 62.7602,
+  "lng": 29.8471,
+  "pop": 15092,
+  "sv": "Kontiolax"
+ },
+ {
+  "name": "Kauhava",
+  "lat": 63.103,
+  "lng": 23.0713,
+  "pop": 15066
+ },
+ {
+  "name": "Kuusamo",
+  "lat": 65.9645,
+  "lng": 29.1888,
+  "pop": 14784
+ },
+ {
+  "name": "Uusikaupunki",
+  "lat": 60.8004,
+  "lng": 21.4084,
+  "pop": 14750,
+  "sv": "Nystad"
+ },
+ {
+  "name": "Raasepori",
+  "lat": 59.9736,
+  "lng": 23.4339,
+  "pop": 14377,
+  "sv": "Raseborg"
+ },
+ {
+  "name": "Loviisa",
+  "lat": 60.4566,
+  "lng": 26.225,
+  "pop": 14362,
+  "sv": "Lovisa"
+ },
+ {
+  "name": "Kempele",
+  "lat": 64.9131,
+  "lng": 25.5034,
+  "pop": 14293
+ },
+ {
+  "name": "Lapua",
+  "lat": 62.9693,
+  "lng": 23.0088,
+  "pop": 14016,
+  "sv": "Lappo"
+ },
+ {
+  "name": "Kankaanpää",
+  "lat": 61.8,
+  "lng": 22.4167,
+  "pop": 12571
+ },
+ {
+  "name": "Kauhajoki",
+  "lat": 62.4333,
+  "lng": 22.1833,
+  "pop": 12500
+ },
+ {
+  "name": "Ilmajoki",
+  "lat": 62.7333,
+  "lng": 22.5667,
+  "pop": 12473,
+  "sv": "Ilmola"
+ },
+ {
+  "name": "Ulvila",
+  "lat": 61.4284,
+  "lng": 21.871,
+  "pop": 12345,
+  "sv": "Ulvsby"
+ },
+ {
+  "name": "Kalajoki",
+  "lat": 64.25,
+  "lng": 23.95,
+  "pop": 12231
+ },
+ {
+  "name": "Parainen",
+  "lat": 60.3067,
+  "lng": 22.301,
+  "pop": 11962,
+  "sv": "Pargas"
+ },
+ {
+  "name": "Liperi",
+  "lat": 62.5333,
+  "lng": 29.3667,
+  "pop": 11927,
+  "sv": "Libelits"
+ },
+ {
+  "name": "Pedersöre",
+  "lat": 63.65,
+  "lng": 22.6833,
+  "pop": 11330
+ },
+ {
+  "name": "Paimio",
+  "lat": 60.4567,
+  "lng": 22.6869,
+  "pop": 11241,
+  "sv": "Pemar"
+ },
+ {
+  "name": "Eura",
+  "lat": 61.1333,
+  "lng": 22.1333,
+  "pop": 11093
+ },
+ {
+  "name": "Alavus",
+  "lat": 62.5833,
+  "lng": 23.6167,
+  "pop": 10722,
+  "sv": "Alavo"
+ },
+ {
+  "name": "Maarianhamina",
+  "lat": 60.098,
+  "lng": 19.936,
+  "pop": 10682,
+  "sv": "Mariehamn"
+ },
+ {
+  "name": "Muurame",
+  "lat": 62.1333,
+  "lng": 25.6667,
+  "pop": 10662
+ },
+ {
+  "name": "Nivala",
+  "lat": 63.9167,
+  "lng": 24.9667,
+  "pop": 10397
+ },
+ {
+  "name": "Hämeenkyrö",
+  "lat": 61.6391,
+  "lng": 23.1953,
+  "pop": 10351,
+  "sv": "Tavastkyro"
+ },
+ {
+  "name": "Kauniainen",
+  "lat": 60.2121,
+  "lng": 24.7276,
+  "pop": 10200,
+  "sv": "Grankulla"
+ },
+ {
+  "name": "Liminka",
+  "lat": 64.8098,
+  "lng": 25.4154,
+  "pop": 10166,
+  "sv": "Limingo"
+ },
+ {
+  "name": "Sotkamo",
+  "lat": 64.1333,
+  "lng": 28.4167,
+  "pop": 10164
+ },
+ {
+  "name": "Lieksa",
+  "lat": 63.3167,
+  "lng": 30.0167,
+  "pop": 10002
+ },
+ {
+  "name": "Hanko",
+  "lat": 59.8333,
+  "lng": 22.95,
+  "pop": 9962,
+  "sv": "Hangö"
+ },
+ {
+  "name": "Ii",
+  "lat": 65.3174,
+  "lng": 25.3731,
+  "pop": 9800,
+  "sv": "Ijo"
+ },
+ {
+  "name": "Masku",
+  "lat": 60.5708,
+  "lng": 22.0988,
+  "pop": 9628
+ },
+ {
+  "name": "Huittinen",
+  "lat": 61.1833,
+  "lng": 22.7,
+  "pop": 9618,
+  "sv": "Vittis"
+ },
+ {
+  "name": "Närpiö",
+  "lat": 62.4728,
+  "lng": 21.3371,
+  "pop": 9559,
+  "sv": "Närpes"
+ },
+ {
+  "name": "Kitee",
+  "lat": 62.1,
+  "lng": 30.15,
+  "pop": 9483,
+  "sv": "Kides"
+ },
+ {
+  "name": "Keuruu",
+  "lat": 62.2667,
+  "lng": 24.7,
+  "pop": 9088,
+  "sv": "Keuru"
+ },
+ {
+  "name": "Eurajoki",
+  "lat": 61.2,
+  "lng": 21.7333,
+  "pop": 9000,
+  "sv": "Euraåminne"
+ },
+ {
+  "name": "Leppävirta",
+  "lat": 62.4901,
+  "lng": 27.7826,
+  "pop": 8974
+ },
+ {
+  "name": "Nurmes",
+  "lat": 63.5421,
+  "lng": 29.1396,
+  "pop": 8924
+ },
+ {
+  "name": "Lapinlahti",
+  "lat": 63.3667,
+  "lng": 27.4,
+  "pop": 8856
+ },
+ {
+  "name": "Orivesi",
+  "lat": 61.6777,
+  "lng": 24.3572,
+  "pop": 8846
+ },
+ {
+  "name": "Saarijärvi",
+  "lat": 62.7049,
+  "lng": 25.254,
+  "pop": 8831
+ },
+ {
+  "name": "Alajärvi",
+  "lat": 63.0,
+  "lng": 23.8167,
+  "pop": 8793
+ },
+ {
+  "name": "Laitila",
+  "lat": 60.8757,
+  "lng": 21.6976,
+  "pop": 8492,
+  "sv": "Letala"
+ },
+ {
+  "name": "Somero",
+  "lat": 60.6167,
+  "lng": 23.5333,
+  "pop": 8423
+ },
+ {
+  "name": "Karkkila",
+  "lat": 60.5342,
+  "lng": 24.2098,
+  "pop": 8391,
+  "sv": "Högfors"
+ },
+ {
+  "name": "Sodankylä",
+  "lat": 67.4167,
+  "lng": 26.6,
+  "pop": 8067
+ },
+ {
+  "name": "Laihia",
+  "lat": 62.9761,
+  "lng": 22.0114,
+  "pop": 8020,
+  "sv": "Laihela"
+ },
+ {
+  "name": "Asikkala",
+  "lat": 61.2167,
+  "lng": 25.5,
+  "pop": 7870
+ },
+ {
+  "name": "Loppi",
+  "lat": 60.7167,
+  "lng": 24.45,
+  "pop": 7622
+ },
+ {
+  "name": "Keminmaa",
+  "lat": 65.8016,
+  "lng": 24.5448,
+  "pop": 7591
+ },
+ {
+  "name": "Uusikaarlepyy",
+  "lat": 63.5228,
+  "lng": 22.5307,
+  "pop": 7462,
+  "sv": "Nykarleby"
+ },
+ {
+  "name": "Kuhmo",
+  "lat": 64.1333,
+  "lng": 29.5167,
+  "pop": 7413
+ },
+ {
+  "name": "Kiuruvesi",
+  "lat": 63.65,
+  "lng": 26.6167,
+  "pop": 7338
+ },
+ {
+  "name": "Pudasjärvi",
+  "lat": 65.3833,
+  "lng": 26.9167,
+  "pop": 7226
+ },
+ {
+  "name": "Mäntyharju",
+  "lat": 61.4167,
+  "lng": 26.8833,
+  "pop": 7076
+ },
+ {
+  "name": "Inari",
+  "lat": 68.906,
+  "lng": 27.0288,
+  "pop": 7049,
+  "sv": "Enare"
+ },
+ {
+  "name": "Suomussalmi",
+  "lat": 64.8868,
+  "lng": 28.9078,
+  "pop": 7001
+ },
+ {
+  "name": "Kemijärvi",
+  "lat": 66.7131,
+  "lng": 27.4306,
+  "pop": 6918
+ },
+ {
+  "name": "Oulainen",
+  "lat": 64.2667,
+  "lng": 24.8,
+  "pop": 6887
+ },
+ {
+  "name": "Ikaalinen",
+  "lat": 61.7695,
+  "lng": 23.0658,
+  "pop": 6713,
+  "sv": "Ikalis"
+ },
+ {
+  "name": "Kokemäki",
+  "lat": 61.2565,
+  "lng": 22.3564,
+  "pop": 6662,
+  "sv": "Kumo"
+ },
+ {
+  "name": "Kittilä",
+  "lat": 67.6647,
+  "lng": 24.8936,
+  "pop": 6658
+ },
+ {
+  "name": "Suonenjoki",
+  "lat": 62.6167,
+  "lng": 27.1333,
+  "pop": 6615
+ },
+ {
+  "name": "Harjavalta",
+  "lat": 61.3167,
+  "lng": 22.1333,
+  "pop": 6605
+ },
+ {
+  "name": "Tyrnävä",
+  "lat": 64.7647,
+  "lng": 25.6523,
+  "pop": 6538
+ },
+ {
+  "name": "Haapajärvi",
+  "lat": 63.75,
+  "lng": 25.3333,
+  "pop": 6482
+ },
+ {
+  "name": "Mänttä-Vilppula",
+  "lat": 62.0301,
+  "lng": 24.6279,
+  "pop": 6459
+ },
+ {
+  "name": "Iitti",
+  "lat": 60.8949,
+  "lng": 26.3387,
+  "pop": 6410,
+  "sv": "Itis"
+ },
+ {
+  "name": "Outokumpu",
+  "lat": 62.7268,
+  "lng": 29.0159,
+  "pop": 6404
+ },
+ {
+  "name": "Rusko",
+  "lat": 60.5333,
+  "lng": 22.2167,
+  "pop": 6397
+ },
+ {
+  "name": "Haapavesi",
+  "lat": 64.1333,
+  "lng": 25.3667,
+  "pop": 6347
+ },
+ {
+  "name": "Kruunupyy",
+  "lat": 63.7286,
+  "lng": 23.0339,
+  "pop": 6318,
+  "sv": "Kronoby"
+ },
+ {
+  "name": "Mynämäki",
+  "lat": 60.6791,
+  "lng": 21.9927,
+  "pop": 6271,
+  "sv": "Virmo"
+ },
+ {
+  "name": "Vöyri",
+  "lat": 63.1361,
+  "lng": 22.2522,
+  "pop": 6264,
+  "sv": "Vörå"
+ },
+ {
+  "name": "Siuntio",
+  "lat": 60.1386,
+  "lng": 24.2272,
+  "pop": 6251,
+  "sv": "Sjundeå"
+ },
+ {
+  "name": "Säkylä",
+  "lat": 61.0333,
+  "lng": 22.3333,
+  "pop": 6237
+ },
+ {
+  "name": "Pälkäne",
+  "lat": 61.3342,
+  "lng": 24.272,
+  "pop": 6203
+ },
+ {
+  "name": "Virrat",
+  "lat": 62.2476,
+  "lng": 23.78,
+  "pop": 6165,
+  "sv": "Virdois"
+ },
+ {
+  "name": "Kristiinankaupunki",
+  "lat": 62.2743,
+  "lng": 21.376,
+  "pop": 6131,
+  "sv": "Kristinestad"
+ },
+ {
+  "name": "Parkano",
+  "lat": 62.0167,
+  "lng": 23.0167,
+  "pop": 6092
+ },
+ {
+  "name": "Luoto",
+  "lat": 63.7539,
+  "lng": 22.7473,
+  "pop": 5934,
+  "sv": "Larsmo"
+ },
+ {
+  "name": "Tammela",
+  "lat": 60.8103,
+  "lng": 23.7682,
+  "pop": 5810
+ },
+ {
+  "name": "Viitasaari",
+  "lat": 63.0667,
+  "lng": 25.8667,
+  "pop": 5787
+ },
+ {
+  "name": "Juva",
+  "lat": 61.9,
+  "lng": 27.85,
+  "pop": 5628
+ },
+ {
+  "name": "Maalahti",
+  "lat": 62.9423,
+  "lng": 21.5731,
+  "pop": 5517,
+  "sv": "Malax"
+ },
+ {
+  "name": "Inkoo",
+  "lat": 60.0459,
+  "lng": 24.0046,
+  "pop": 5416,
+  "sv": "Ingå"
+ },
+ {
+  "name": "Kannus",
+  "lat": 63.9,
+  "lng": 23.9,
+  "pop": 5255
+ },
+ {
+  "name": "Ähtäri",
+  "lat": 62.554,
+  "lng": 24.0619,
+  "pop": 5180,
+  "sv": "Etseri"
+ },
+ {
+  "name": "Kangasniemi",
+  "lat": 61.9936,
+  "lng": 26.6478,
+  "pop": 5057
+ },
+ {
+  "name": "Pornainen",
+  "lat": 60.4758,
+  "lng": 25.3749,
+  "pop": 4964,
+  "sv": "Borgnäs"
+ },
+ {
+  "name": "Nakkila",
+  "lat": 61.3667,
+  "lng": 22.0,
+  "pop": 4905
+ },
+ {
+  "name": "Jokioinen",
+  "lat": 60.8016,
+  "lng": 23.48,
+  "pop": 4828,
+  "sv": "Jockis"
+ },
+ {
+  "name": "Ruokolahti",
+  "lat": 61.2833,
+  "lng": 28.8333,
+  "pop": 4721,
+  "sv": "Ruokolax"
+ },
+ {
+  "name": "Nousiainen",
+  "lat": 60.6042,
+  "lng": 22.0793,
+  "pop": 4685,
+  "sv": "Nousis"
+ },
+ {
+  "name": "Sievi",
+  "lat": 63.9,
+  "lng": 24.5,
+  "pop": 4654
+ },
+ {
+  "name": "Pyhäjärvi",
+  "lat": 63.6812,
+  "lng": 25.9812,
+  "pop": 4639
+ },
+ {
+  "name": "Teuva",
+  "lat": 62.4819,
+  "lng": 21.7416,
+  "pop": 4628,
+  "sv": "Östermark"
+ },
+ {
+  "name": "Taipalsaari",
+  "lat": 61.15,
+  "lng": 28.05,
+  "pop": 4591
+ },
+ {
+  "name": "Vesilahti",
+  "lat": 61.3167,
+  "lng": 23.6167,
+  "pop": 4550
+ },
+ {
+  "name": "Joroinen",
+  "lat": 62.1782,
+  "lng": 27.8316,
+  "pop": 4543,
+  "sv": "Jorois"
+ },
+ {
+  "name": "Askola",
+  "lat": 60.5333,
+  "lng": 25.6,
+  "pop": 4515
+ },
+ {
+  "name": "Urjala",
+  "lat": 61.0833,
+  "lng": 23.5333,
+  "pop": 4495
+ },
+ {
+  "name": "Hankasalmi",
+  "lat": 62.3833,
+  "lng": 26.4333,
+  "pop": 4468
+ },
+ {
+  "name": "Siikajoki",
+  "lat": 64.6667,
+  "lng": 25.1,
+  "pop": 4386
+ },
+ {
+  "name": "Ilomantsi",
+  "lat": 62.6716,
+  "lng": 30.9328,
+  "pop": 4327,
+  "sv": "Ilomants"
+ },
+ {
+  "name": "Luumäki",
+  "lat": 60.9262,
+  "lng": 27.5814,
+  "pop": 4327
+ },
+ {
+  "name": "Isokyrö",
+  "lat": 63.0117,
+  "lng": 22.3333,
+  "pop": 4296,
+  "sv": "Storkyro"
+ },
+ {
+  "name": "Parikkala",
+  "lat": 61.55,
+  "lng": 29.5,
+  "pop": 4274
+ },
+ {
+  "name": "Juuka",
+  "lat": 63.2333,
+  "lng": 29.25,
+  "pop": 4118,
+  "sv": "Juga"
+ },
+ {
+  "name": "Kaustinen",
+  "lat": 63.5488,
+  "lng": 23.6884,
+  "pop": 4098,
+  "sv": "Kaustby"
+ },
+ {
+  "name": "Joutsa",
+  "lat": 61.7333,
+  "lng": 26.1167,
+  "pop": 4060
+ },
+ {
+  "name": "Ruovesi",
+  "lat": 61.9858,
+  "lng": 24.0571,
+  "pop": 4002
+ },
+ {
+  "name": "Aura",
+  "lat": 60.6471,
+  "lng": 22.5876,
+  "pop": 3965
+ },
+ {
+  "name": "Polvijärvi",
+  "lat": 62.85,
+  "lng": 29.3667,
+  "pop": 3957
+ },
+ {
+  "name": "Kolari",
+  "lat": 67.3305,
+  "lng": 23.7779,
+  "pop": 3952
+ },
+ {
+  "name": "Pielavesi",
+  "lat": 63.2333,
+  "lng": 26.75,
+  "pop": 3944
+ },
+ {
+  "name": "Tohmajärvi",
+  "lat": 62.1833,
+  "lng": 30.3833,
+  "pop": 3925
+ },
+ {
+  "name": "Pihtipudas",
+  "lat": 63.3833,
+  "lng": 25.5667,
+  "pop": 3697
+ },
+ {
+  "name": "Ylitornio",
+  "lat": 66.3089,
+  "lng": 23.6773,
+  "pop": 3697,
+  "sv": "Övertorneå"
+ },
+ {
+  "name": "Jomala",
+  "lat": 60.149,
+  "lng": 19.951,
+  "pop": 3662
+ },
+ {
+  "name": "Uurainen",
+  "lat": 62.5,
+  "lng": 25.45,
+  "pop": 3652
+ },
+ {
+  "name": "Taivalkoski",
+  "lat": 65.5667,
+  "lng": 28.25,
+  "pop": 3624
+ },
+ {
+  "name": "Ranua",
+  "lat": 65.9167,
+  "lng": 26.5333,
+  "pop": 3563
+ },
+ {
+  "name": "Sonkajärvi",
+  "lat": 63.6667,
+  "lng": 27.5167,
+  "pop": 3551
+ },
+ {
+  "name": "Petäjävesi",
+  "lat": 62.25,
+  "lng": 25.2,
+  "pop": 3548
+ },
+ {
+  "name": "Karstula",
+  "lat": 62.8667,
+  "lng": 24.7833,
+  "pop": 3541
+ },
+ {
+  "name": "Sysmä",
+  "lat": 61.5,
+  "lng": 25.6833,
+  "pop": 3393
+ },
+ {
+  "name": "Vieremä",
+  "lat": 63.75,
+  "lng": 27.0167,
+  "pop": 3353
+ },
+ {
+  "name": "Kuortane",
+  "lat": 62.8,
+  "lng": 23.5,
+  "pop": 3328
+ },
+ {
+  "name": "Kemiönsaari",
+  "lat": 60.1605,
+  "lng": 22.729,
+  "pop": 3287,
+  "sv": "Kimitoön"
+ },
+ {
+  "name": "Rantasalmi",
+  "lat": 62.0667,
+  "lng": 28.3,
+  "pop": 3247
+ },
+ {
+  "name": "Salla",
+  "lat": 66.8333,
+  "lng": 28.6667,
+  "pop": 3235
+ },
+ {
+  "name": "Pello",
+  "lat": 66.7736,
+  "lng": 23.9626,
+  "pop": 3182
+ },
+ {
+  "name": "Savitaipale",
+  "lat": 61.2,
+  "lng": 27.7,
+  "pop": 3151
+ },
+ {
+  "name": "Paltamo",
+  "lat": 64.4167,
+  "lng": 27.8333,
+  "pop": 2972
+ },
+ {
+  "name": "Pyhäjoki",
+  "lat": 64.4667,
+  "lng": 24.2333,
+  "pop": 2970
+ },
+ {
+  "name": "Sauvo",
+  "lat": 60.3431,
+  "lng": 22.6964,
+  "pop": 2968,
+  "sv": "Sagu"
+ },
+ {
+  "name": "Rautalampi",
+  "lat": 62.6333,
+  "lng": 26.8333,
+  "pop": 2953
+ },
+ {
+  "name": "Lapinjärvi",
+  "lat": 60.6244,
+  "lng": 26.1972,
+  "pop": 2937,
+  "sv": "Lappträsk"
+ },
+ {
+  "name": "Veteli",
+  "lat": 63.4784,
+  "lng": 23.7828,
+  "pop": 2931,
+  "sv": "Vetil"
+ },
+ {
+  "name": "Heinävesi",
+  "lat": 62.4333,
+  "lng": 28.6,
+  "pop": 2909
+ },
+ {
+  "name": "Lemi",
+  "lat": 61.0624,
+  "lng": 27.8057,
+  "pop": 2885
+ },
+ {
+  "name": "Merikarvia",
+  "lat": 61.8584,
+  "lng": 21.5004,
+  "pop": 2882,
+  "sv": "Sastmola"
+ },
+ {
+  "name": "Posio",
+  "lat": 66.1086,
+  "lng": 28.1719,
+  "pop": 2872
+ },
+ {
+  "name": "Tervola",
+  "lat": 66.0833,
+  "lng": 24.8,
+  "pop": 2820
+ },
+ {
+  "name": "Virolahti",
+  "lat": 60.586,
+  "lng": 27.707,
+  "pop": 2796,
+  "sv": "Vederlax"
+ },
+ {
+  "name": "Toholampi",
+  "lat": 63.7667,
+  "lng": 24.25,
+  "pop": 2787
+ },
+ {
+  "name": "Simo",
+  "lat": 65.6667,
+  "lng": 25.05,
+  "pop": 2753
+ },
+ {
+  "name": "Lappajärvi",
+  "lat": 63.2,
+  "lng": 23.6333,
+  "pop": 2710
+ },
+ {
+  "name": "Puumala",
+  "lat": 61.5273,
+  "lng": 28.1749,
+  "pop": 2693
+ },
+ {
+  "name": "Padasjoki",
+  "lat": 61.35,
+  "lng": 25.2833,
+  "pop": 2670
+ },
+ {
+  "name": "Akaa",
+  "lat": 61.168,
+  "lng": 23.869,
+  "pop": 2647,
+  "sv": "Ackas"
+ },
+ {
+  "name": "Vimpeli",
+  "lat": 63.1619,
+  "lng": 23.8192,
+  "pop": 2603,
+  "sv": "Vindala"
+ },
+ {
+  "name": "Punkalaidun",
+  "lat": 61.1167,
+  "lng": 23.1,
+  "pop": 2595
+ },
+ {
+  "name": "Kaavi",
+  "lat": 62.9833,
+  "lng": 28.5,
+  "pop": 2578
+ },
+ {
+  "name": "Perho",
+  "lat": 63.2167,
+  "lng": 24.4167,
+  "pop": 2572
+ },
+ {
+  "name": "Vaala",
+  "lat": 64.5667,
+  "lng": 26.8333,
+  "pop": 2567
+ },
+ {
+  "name": "Reisjärvi",
+  "lat": 63.6167,
+  "lng": 24.9,
+  "pop": 2534
+ },
+ {
+  "name": "Hartola",
+  "lat": 61.5833,
+  "lng": 26.0167,
+  "pop": 2463,
+  "sv": "Gustav Adolfs  "
+ },
+ {
+  "name": "Utajärvi",
+  "lat": 64.7625,
+  "lng": 26.4194,
+  "pop": 2447
+ },
+ {
+  "name": "Konnevesi",
+  "lat": 62.6167,
+  "lng": 26.3167,
+  "pop": 2429
+ },
+ {
+  "name": "Finström",
+  "lat": 60.2667,
+  "lng": 19.9333,
+  "pop": 2412
+ },
+ {
+  "name": "Alavieska",
+  "lat": 64.1667,
+  "lng": 24.3,
+  "pop": 2407
+ },
+ {
+  "name": "Kärsämäki",
+  "lat": 63.9667,
+  "lng": 25.7667,
+  "pop": 2350
+ },
+ {
+  "name": "Puolanka",
+  "lat": 64.8667,
+  "lng": 27.6667,
+  "pop": 2348
+ },
+ {
+  "name": "Toivakka",
+  "lat": 62.1,
+  "lng": 26.0833,
+  "pop": 2333
+ },
+ {
+  "name": "Sulkava",
+  "lat": 61.7869,
+  "lng": 28.373,
+  "pop": 2328
+ },
+ {
+  "name": "Muonio",
+  "lat": 67.9555,
+  "lng": 23.6826,
+  "pop": 2321
+ },
+ {
+  "name": "Tuusniemi",
+  "lat": 62.8167,
+  "lng": 28.5,
+  "pop": 2312
+ },
+ {
+  "name": "Evijärvi",
+  "lat": 63.3667,
+  "lng": 23.4833,
+  "pop": 2262
+ },
+ {
+  "name": "Ypäjä",
+  "lat": 60.8,
+  "lng": 23.2833,
+  "pop": 2185
+ },
+ {
+  "name": "Koski Tl",
+  "lat": 60.65,
+  "lng": 23.15,
+  "pop": 2182,
+  "sv": "Koskis"
+ },
+ {
+  "name": "Karvia",
+  "lat": 62.1333,
+  "lng": 22.5667,
+  "pop": 2162
+ },
+ {
+  "name": "Marttila",
+  "lat": 60.5833,
+  "lng": 22.9,
+  "pop": 2125,
+  "sv": "S:t Mårtens  "
+ },
+ {
+  "name": "Humppila",
+  "lat": 60.9333,
+  "lng": 23.3667,
+  "pop": 2084
+ },
+ {
+  "name": "Hirvensalmi",
+  "lat": 61.6333,
+  "lng": 26.8,
+  "pop": 2046
+ },
+ {
+  "name": "Kuhmoinen",
+  "lat": 61.5667,
+  "lng": 25.1833,
+  "pop": 2020,
+  "sv": "Kuhmois"
+ },
+ {
+  "name": "Lumijoki",
+  "lat": 64.8374,
+  "lng": 25.1861,
+  "pop": 2016
+ },
+ {
+  "name": "Hyrynsalmi",
+  "lat": 64.6667,
+  "lng": 28.5333,
+  "pop": 1998
+ },
+ {
+  "name": "Korsnäs",
+  "lat": 62.7833,
+  "lng": 21.2,
+  "pop": 1985
+ },
+ {
+  "name": "Keitele",
+  "lat": 63.1833,
+  "lng": 26.3667,
+  "pop": 1964
+ },
+ {
+  "name": "Hausjärvi",
+  "lat": 60.7833,
+  "lng": 25.0333,
+  "pop": 1963
+ },
+ {
+  "name": "Pomarkku",
+  "lat": 61.6935,
+  "lng": 22.0086,
+  "pop": 1921,
+  "sv": "Påmark"
+ },
+ {
+  "name": "Pyhäranta",
+  "lat": 60.95,
+  "lng": 21.45,
+  "pop": 1910
+ },
+ {
+  "name": "Rääkkylä",
+  "lat": 62.3167,
+  "lng": 29.6167,
+  "pop": 1858
+ },
+ {
+  "name": "Lemland",
+  "lat": 60.0718,
+  "lng": 20.0847,
+  "pop": 1829
+ },
+ {
+  "name": "Vesanto",
+  "lat": 62.9333,
+  "lng": 26.4167,
+  "pop": 1828
+ },
+ {
+  "name": "Soini",
+  "lat": 62.8667,
+  "lng": 24.2167,
+  "pop": 1793
+ },
+ {
+  "name": "Isojoki",
+  "lat": 62.1132,
+  "lng": 21.9588,
+  "pop": 1771,
+  "sv": "Storå"
+ },
+ {
+  "name": "Enontekiö",
+  "lat": 68.3857,
+  "lng": 23.6321,
+  "pop": 1765,
+  "sv": "Enontekis"
+ },
+ {
+  "name": "Pukkila",
+  "lat": 60.644,
+  "lng": 25.5821,
+  "pop": 1737
+ },
+ {
+  "name": "Taivassalo",
+  "lat": 60.5609,
+  "lng": 21.6164,
+  "pop": 1722,
+  "sv": "Tövsala"
+ },
+ {
+  "name": "Myrskylä",
+  "lat": 60.6696,
+  "lng": 25.8475,
+  "pop": 1706,
+  "sv": "Mörskom"
+ },
+ {
+  "name": "Kihniö",
+  "lat": 62.2,
+  "lng": 23.1833,
+  "pop": 1697
+ },
+ {
+  "name": "Miehikkälä",
+  "lat": 60.6667,
+  "lng": 27.7,
+  "pop": 1697
+ },
+ {
+  "name": "Saltvik",
+  "lat": 60.2833,
+  "lng": 20.05,
+  "pop": 1691
+ },
+ {
+  "name": "Pyhäntä",
+  "lat": 64.1,
+  "lng": 26.3167,
+  "pop": 1674
+ },
+ {
+  "name": "Siikalatva",
+  "lat": 64.2667,
+  "lng": 25.8667,
+  "pop": 1661
+ },
+ {
+  "name": "Jämijärvi",
+  "lat": 61.8167,
+  "lng": 22.7,
+  "pop": 1659
+ },
+ {
+  "name": "Juupajoki",
+  "lat": 61.799,
+  "lng": 24.3694,
+  "pop": 1657
+ },
+ {
+  "name": "Kinnula",
+  "lat": 63.3833,
+  "lng": 24.95,
+  "pop": 1492
+ },
+ {
+  "name": "Rautavaara",
+  "lat": 63.4833,
+  "lng": 28.3,
+  "pop": 1403
+ },
+ {
+  "name": "Tervo",
+  "lat": 62.95,
+  "lng": 26.75,
+  "pop": 1398
+ },
+ {
+  "name": "Hammarland",
+  "lat": 60.2167,
+  "lng": 19.75,
+  "pop": 1395
+ },
+ {
+  "name": "Multia",
+  "lat": 62.4167,
+  "lng": 24.7833,
+  "pop": 1384
+ },
+ {
+  "name": "Oripää",
+  "lat": 60.85,
+  "lng": 22.6833,
+  "pop": 1297
+ },
+ {
+  "name": "Enonkoski",
+  "lat": 62.0833,
+  "lng": 28.9333,
+  "pop": 1285
+ },
+ {
+  "name": "Kaskinen",
+  "lat": 62.3844,
+  "lng": 21.2233,
+  "pop": 1278,
+  "sv": "Kaskö"
+ },
+ {
+  "name": "Siikainen",
+  "lat": 61.877,
+  "lng": 21.8194,
+  "pop": 1248,
+  "sv": "Siikais"
+ },
+ {
+  "name": "Kannonkoski",
+  "lat": 62.9667,
+  "lng": 25.25,
+  "pop": 1173
+ },
+ {
+  "name": "Ristijärvi",
+  "lat": 64.5,
+  "lng": 28.2167,
+  "pop": 1162
+ },
+ {
+  "name": "Kyyjärvi",
+  "lat": 63.0333,
+  "lng": 24.5667,
+  "pop": 1138
+ },
+ {
+  "name": "Karijoki",
+  "lat": 62.3085,
+  "lng": 21.7086,
+  "pop": 1136,
+  "sv": "Bötom"
+ },
+ {
+  "name": "Utsjoki",
+  "lat": 69.9086,
+  "lng": 27.0284,
+  "pop": 1127
+ },
+ {
+  "name": "Merijärvi",
+  "lat": 64.3,
+  "lng": 24.45,
+  "pop": 1032
+ },
+ {
+  "name": "Sund",
+  "lat": 60.25,
+  "lng": 20.1167,
+  "pop": 1016
+ },
+ {
+  "name": "Kivijärvi",
+  "lat": 63.1198,
+  "lng": 25.0784,
+  "pop": 1010
+ },
+ {
+  "name": "Halsua",
+  "lat": 63.4667,
+  "lng": 24.1667,
+  "pop": 993,
+  "sv": "Halso"
+ },
+ {
+  "name": "Savukoski",
+  "lat": 67.2925,
+  "lng": 28.1581,
+  "pop": 983
+ },
+ {
+  "name": "Kustavi",
+  "lat": 60.5453,
+  "lng": 21.3588,
+  "pop": 965,
+  "sv": "Gustavs"
+ },
+ {
+  "name": "Eckerö",
+  "lat": 60.2125,
+  "lng": 19.6144,
+  "pop": 959
+ },
+ {
+  "name": "Hailuoto",
+  "lat": 65.009,
+  "lng": 24.7139,
+  "pop": 928,
+  "sv": "Karlö"
+ },
+ {
+  "name": "Pelkosenniemi",
+  "lat": 67.1108,
+  "lng": 27.5106,
+  "pop": 922
+ },
+ {
+  "name": "Luhanka",
+  "lat": 61.7968,
+  "lng": 25.7046,
+  "pop": 688
+ },
+ {
+  "name": "Lestijärvi",
+  "lat": 63.5333,
+  "lng": 24.65,
+  "pop": 653
+ },
+ {
+  "name": "Föglö",
+  "lat": 60.0139,
+  "lng": 20.4138,
+  "pop": 632
+ },
+ {
+  "name": "Brändö",
+  "lat": 60.4117,
+  "lng": 21.0453,
+  "pop": 515
+ },
+ {
+  "name": "Geta",
+  "lat": 60.3745,
+  "lng": 19.8446,
+  "pop": 452
+ },
+ {
+  "name": "Vårdö",
+  "lat": 60.25,
+  "lng": 20.3833,
+  "pop": 411
+ },
+ {
+  "name": "Kumlinge",
+  "lat": 60.2601,
+  "lng": 20.7789,
+  "pop": 384
+ },
+ {
+  "name": "Kökar",
+  "lat": 59.9205,
+  "lng": 20.9088,
+  "pop": 355
+ },
+ {
+  "name": "Lumparland",
+  "lat": 60.117,
+  "lng": 20.2582,
+  "pop": 335
+ },
+ {
+  "name": "Sottunga",
+  "lat": 60.1302,
+  "lng": 20.6668,
+  "pop": 144
+ },
+ {
+  "name": "Hattula",
+  "lat": 61.0462,
+  "lng": 24.3546,
+  "pop": 0
+ },
+ {
+  "name": "Janakkala",
+  "lat": 60.9167,
+  "lng": 24.6333,
+  "pop": 0
+ },
+ {
+  "name": "Kärkölä",
+  "lat": 60.8667,
+  "lng": 25.2833,
+  "pop": 0
+ },
+ {
+  "name": "Muhos",
+  "lat": 64.7667,
+  "lng": 26.1,
+  "pop": 0
+ },
+ {
+  "name": "Mustasaari",
+  "lat": 63.1167,
+  "lng": 21.7,
+  "pop": 0,
+  "sv": "Korsholm"
+ },
+ {
+  "name": "Pyhtää",
+  "lat": 60.5,
+  "lng": 26.7167,
+  "pop": 0,
+  "sv": "Pyttis"
+ },
+ {
+  "name": "Pöytyä",
+  "lat": 60.7,
+  "lng": 22.75,
+  "pop": 0
+ },
+ {
+  "name": "Rautjärvi",
+  "lat": 61.4333,
+  "lng": 29.3667,
+  "pop": 0
+ },
+ {
+  "name": "Vehmaa",
+  "lat": 60.6833,
+  "lng": 21.7167,
+  "pop": 0,
+  "sv": "Vemo"
+ }
+]
