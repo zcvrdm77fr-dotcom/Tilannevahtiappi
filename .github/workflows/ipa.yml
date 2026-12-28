@@ -10,13 +10,14 @@ concurrency:
   cancel-in-progress: true
 jobs:
   ios:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - run: node Tests/feeds.cjs
+      - run: bash Tests/check.sh
       - run: bash build.sh
       - name: Julkaise allekirjoitettava IPA
         env:

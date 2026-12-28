@@ -64,7 +64,7 @@ func save<T:Codable>(_ key:String,_ value:T) {
         content.body=items.count==1 ? first.title : first.city+" · "+first.title
         content.sound = .default
         content.threadIdentifier="tilanne"
-        if let data=try? JSONEncoder().encode(first) {content.userInfo=["notice":data]}
+        if let data=try? JSONEncoder().encode(first) {content.userInfo=["notice":data.base64EncodedString()]}
         let version=revision
         do {
             try await alerts.add(UNNotificationRequest(identifier:first.id,content:content,trigger:nil))
@@ -112,7 +112,7 @@ final class Delegate:NSObject,UIApplicationDelegate,UNUserNotificationCenterDele
         completion([.banner,.list,.sound])
     }
     func userNotificationCenter(_ center:UNUserNotificationCenter,didReceive response:UNNotificationResponse,withCompletionHandler completion:@escaping()->Void){
-        if let data=response.notification.request.content.userInfo["notice"] as? Data,
+        if let text=response.notification.request.content.userInfo["notice"] as? String, let data=Data(base64Encoded:text),
            let item=try? JSONDecoder().decode(Notice.self,from:data){
             Task { @MainActor in
                 Monitor.shared.showSettings=false
